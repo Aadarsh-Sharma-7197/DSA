@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Math
 |  |
 | ------- |
+| [0504-base-7](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0504-base-7) |
 | [0539-minimum-time-difference](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0539-minimum-time-difference) |
 | [0633-sum-of-square-numbers](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0633-sum-of-square-numbers) |
 | [0780-reaching-points](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0780-reaching-points) |
@@ -230,6 +231,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0115-distinct-subsequences](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0115-distinct-subsequences) |
 | [0299-bulls-and-cows](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0299-bulls-and-cows) |
 | [0345-reverse-vowels-of-a-string](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0345-reverse-vowels-of-a-string) |
+| [0504-base-7](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0504-base-7) |
 | [0539-minimum-time-difference](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0539-minimum-time-difference) |
 | [0678-valid-parenthesis-string](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0678-valid-parenthesis-string) |
 | [0680-valid-palindrome-ii](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0680-valid-palindrome-ii) |
