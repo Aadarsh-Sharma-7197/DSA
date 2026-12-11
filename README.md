@@ -281,6 +281,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3794-reverse-string-prefix](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3913-sort-vowels-by-frequency](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/3913-sort-vowels-by-frequency) |
+| [4102-count-valid-substrings-i](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/4102-count-valid-substrings-i) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0869-reordered-power-of-2](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0869-reordered-power-of-2) |
 | [1925-count-square-sum-triples](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/1925-count-square-sum-triples) |
 | [3483-unique-3-digit-even-numbers](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/3483-unique-3-digit-even-numbers) |
+| [4102-count-valid-substrings-i](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/4102-count-valid-substrings-i) |
 ## Sliding Window
 |  |
 | ------- |
