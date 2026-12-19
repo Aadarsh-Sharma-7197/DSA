@@ -6,6 +6,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0135-candy](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0135-candy) |
 | [0152-maximum-product-subarray](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0152-maximum-product-subarray) |
+| [0169-majority-element](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0169-majority-element) |
 | [0238-product-of-array-except-self](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0238-product-of-array-except-self) |
 | [0435-non-overlapping-intervals](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0539-minimum-time-difference](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0539-minimum-time-difference) |
@@ -308,6 +309,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0169-majority-element](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0169-majority-element) |
 | [0299-bulls-and-cows](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0299-bulls-and-cows) |
 | [0791-custom-sort-string](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0791-custom-sort-string) |
 | [0869-reordered-power-of-2](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0869-reordered-power-of-2) |
@@ -392,6 +394,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0147-insertion-sort-list](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0147-insertion-sort-list) |
+| [0169-majority-element](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0169-majority-element) |
 | [0435-non-overlapping-intervals](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0435-non-overlapping-intervals) |
 | [0539-minimum-time-difference](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0539-minimum-time-difference) |
 | [0791-custom-sort-string](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0791-custom-sort-string) |
@@ -414,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Counting
 |  |
 | ------- |
+| [0169-majority-element](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0169-majority-element) |
 | [0299-bulls-and-cows](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0299-bulls-and-cows) |
 | [0869-reordered-power-of-2](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0869-reordered-power-of-2) |
 | [1267-count-servers-that-communicate](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/1267-count-servers-that-communicate) |
@@ -574,4 +578,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1605-find-valid-matrix-given-row-and-column-sums](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/1605-find-valid-matrix-given-row-and-column-sums) |
+## Divide and Conquer
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0169-majority-element) |
+## Boyer–Moore Majority Vote Algorithm
+|  |
+| ------- |
+| [0169-majority-element](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0169-majority-element) |
 <!---LeetCode Topics End-->
