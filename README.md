@@ -301,6 +301,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [3794-reverse-string-prefix](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/3794-reverse-string-prefix) |
 | [3884-first-matching-character-from-both-ends](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/3884-first-matching-character-from-both-ends) |
 | [3913-sort-vowels-by-frequency](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/3913-sort-vowels-by-frequency) |
+| [3931-check-adjacent-digit-differences](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/3931-check-adjacent-digit-differences) |
 | [4102-count-valid-substrings-i](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/4102-count-valid-substrings-i) |
 ## Bit Manipulation
 |  |
