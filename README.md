@@ -177,6 +177,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search
 |  |
 | ------- |
+| [0278-first-bad-version](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0278-first-bad-version) |
 | [0633-sum-of-square-numbers](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0633-sum-of-square-numbers) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1631-path-with-minimum-effort](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/1631-path-with-minimum-effort) |
@@ -623,4 +624,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0176-second-highest-salary](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0176-second-highest-salary) |
+## Interactive
+|  |
+| ------- |
+| [0278-first-bad-version](https://github.com/Aadarsh-Sharma-7197/DSA/tree/master/0278-first-bad-version) |
 <!---LeetCode Topics End-->
